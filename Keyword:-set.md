@@ -1,4 +1,4 @@
-# Keyword - set
+# Keyword: set
 
 ### Description
 
