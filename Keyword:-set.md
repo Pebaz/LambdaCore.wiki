@@ -1,5 +1,3 @@
-# Keyword: set
-
 ### Description
 
 Insert a new entry into the current scope's symbol table. If the key already exists in an upper level scope, assign the value to the older entry rather than redefining the same name within the scope.
