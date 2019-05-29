@@ -6,6 +6,10 @@ Breaks out of loops.
 
 ```clojure
 
+(loop 'i 3 '[
+    (break)
+])
+
 :: Loop foo
 (loop 'x 4 '[
     (prin "X: ")(print x)
