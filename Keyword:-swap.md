@@ -1,6 +1,6 @@
 ### Description
 
-Swaps a value in a collection with another value. Since [`get`]() always returns the value (and not a reference to) an element in a collection, it is impossible to set elements within a collection. This is where `swap` comes in handy. You can pass it a list of values that are used as sequential keys to the collections that it comes across.
+Swaps a value in a collection with another value. Since [`get`](https://github.com/Pebaz/LambdaCore/wiki/Keyword:-get) always returns the value (and not a reference to) an element in a collection, it is impossible to set elements within a collection. This is where `swap` comes in handy. You can pass it a list of values that are used as sequential keys to the collections that it comes across.
 
 ### Usage
 
