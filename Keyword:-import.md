@@ -19,7 +19,7 @@ Imported files are run and their symbol table appended to the current symbol tab
 :: Some-other-file.lcore
 (loop 'i 3 '[
     (import "hi.lcore")
-    (hello)  :: Prints "HI" each iteration
+    (hello)  :: Prints "HELLO" each iteration
 ])
 
 (hello)  :: No longer in scope.
